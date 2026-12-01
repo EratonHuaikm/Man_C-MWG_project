@@ -127,7 +127,7 @@ Nella parte inferiore del browser è sempre visibile la barra di stato in tempo 
 
 ---
 
-## Struttura del Repository
+## Struttura 
 
 ```text
 .
