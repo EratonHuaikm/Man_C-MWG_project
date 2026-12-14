@@ -18,11 +18,17 @@
 ## 🚀 Software Distribuito, Roadmap e Aree di Lavoro
 
 Il progetto **Man_C-MWG** sviluppa e distribuisce software funzionante multipiattaforma, affiancato da moduli di simulazione, integrazione hardware e test diretti sul campo:
+* **Applicazioni Android (`.apk`) & Release Attive — Già Disponibili e Funzionanti:** Distribuzione attiva nella sezione [Releases](https://github.com/EratonHuaikm/Man_C-MWG_project/releases) di APK compilati (`arm64-v8a` / Python-Kivy-Buildozer / C++17), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
 
-* **Applicazioni Android (`.apk`) — Già Disponibili e Funzionanti:** Distribuzione attiva nella sezione *Releases* di APK compilati, indipendenti e funzionanti offline su dispositivi Android (`arm64-v8a` / Python-Kivy-Buildozer), tra cui:
-  * **AILU APK** (applicazione Android pronta all'uso)
-  * **BIOLMEDICARE - IKARO SBRW (v8.6)** (suite offline per Android — vedi cartella `IKARO-SBRW-v8.6`)
-  * *Altre release, sia per sistema Android che Windows, saranno rilasciate rispettando la licenza Open Source.*
+| Software / Modulo | Versione | Architettura & Funzione Principale | Release |
+| :--- | :---: | :--- | :---: |
+| **SBRW VACUUM** | `v1.0.0` | Pulitore Android standalone (modalità `Adb` TCP `127.0.0.1:5555` pure-Python RSA e `×Adb` senza root), telemetria RAM/Storage reale, protezione `/ABC/` e auto-exit. | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/v1.0.0) |
+| **STRONG-Browser** | `v1.1.1` | Micro-browser Android effimero (Kivy + Hardened WebView + motore nativo C++17 `libstrong_shield.so`), Threat Intelligence Live (147.1k+ regole), anti-fingerprinting, sanitizzazione URL e `PANIC WIPE` istantaneo. | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/strong-browser-v1.1.1) |
+| **AiLU (AI_LOCAL_UNI)** | `v2.3.0` | *Universal API Sentinel* locale e zero-cloud per Android: diagnostica hardware, telemetria kernel/rete, scansione porta ADB `5555` e salvataggio su JSON. | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/v2.3.0) |
+| **BIOLMEDICARE - IKARO SBRW** | `v8.6` | Suite offline per Android con motore OCR locale Google ML Kit, ricostruzione tabellare e inferenza su `SBRW_Medical_DB.json` (vedi cartella `IKARO-SBRW-v8.6`). | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/v8.6-ikaro) |
+| **SBRW-GE Titan Core** | `v1.0.0-titan` | Monolite offline con architettura di sviluppo isolata, cifratura AES-256, zero-cloud e protocollo `gvn 4` integrato. | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/v1.0.0-titan) |
+
+  * *Altre release, sia per Android (`.apk`) che per Windows (`.exe`), verranno rilasciate progressivamente sotto licenza GNU GPLv3.*
 * **Eseguibili Windows PC (`.exe`) — In Rilascio Futuro:** Pacchetti desktop standalone per Windows PC con dashboard locali (Tkinter e interfacce HTML/JS) in fase di preparazione per il caricamento futuro nelle *Releases*.
 * **Test e Simulazione su Dispositivi Veri:** Verifica continua direttamente su hardware reale (smartphone Android e PC desktop) per validare prestazioni, stabilità, gestione della memoria, interfaccia grafica e operatività offline.
 * **HUCORE Clinical Core con Integrazione IoT e Ponte Hardware I/O:** Architettura modulare dotata di bridge seriale (`SBRW_Hardware_IO`, comunicazione seriale COM/UART a `115200 bps`) per il collegamento diretto a sensori fisici, microcontrollori, dispositivi IoT e attuatori esterni, con passaggio automatico in modalità *Digital Twin (Self)* quando l'hardware non è connesso.
