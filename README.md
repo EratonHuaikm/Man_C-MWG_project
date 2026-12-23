@@ -47,7 +47,7 @@ Il progetto **Man_C-MWG** sviluppa e distribuisce software funzionante multipiat
 
 ---
 
-## 🔬 Obiettivo del Progetto e Ricerca Privata, Indipendente e Hobbistica
+## 🔬 Obiettivo del Progetto e Ricerca Privata, Indipendente Sviluppo e Hobbistica
 
 I nomi (**AI-KM / HuCore / SeiCore / SBRW-GE**) sono moduli che rappresentano l'insieme dell'Ecosistema **AI + Human** (vedi: [MAN_C_MWG](https://github.com/EratonHuaikm/Man_C-MWG_project/blob/main/MAN_C_MWG)).
 
