@@ -1,6 +1,6 @@
 # Man_C-MWG Project — SBRW-GE / AI-KM Ecosystem
 
-**Ecosistema software open-source operativo per la distribuzione di applicazioni Android (`.apk`), software desktop Windows PC (`.exe` in rilascio futuro), integrazione IoT, Digital Twin e test/simulazione su dispositivi reali.**
+**Ecosistema software open-source operativo per la distribuzione di applicazioni Android (`.apk`), software desktop Windows PC .exe, integrazione IoT, Digital Twin e test/simulazione su dispositivi reali.**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Android APK: Disponibili](https://img.shields.io/badge/Android%20APK-Disponibili-3DDC84?logo=android&logoColor=white)](https://github.com/EratonHuaikm/Man_C-MWG_project/releases)
