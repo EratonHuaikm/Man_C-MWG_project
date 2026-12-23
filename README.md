@@ -18,7 +18,10 @@
 ## 🚀 Software Distribuito, Roadmap e Aree di Lavoro
 
 Il progetto **Man_C-MWG** sviluppa e distribuisce software funzionante multipiattaforma, affiancato da moduli di simulazione, integrazione hardware e test diretti sul campo:
-* **Applicazioni Android (`.apk`) & Release Attive — Già Disponibili e Funzionanti:** Little-Batway.apk e SEI_Vault_Suite.exe Distribuzione attiva nella sezione [Releases](https://github.com/EratonHuaikm/Man_C-MWG_project/releases) di APK compilati (`arm64-v8a` / Python-Kivy-Buildozer / C++17), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
+
+* **Applicazioni Android (`.apk`) & Software Windows (`.exe`) — Già Disponibili e Funzionanti:** Distribuzione attiva nella sezione [Releases](https://github.com) di pacchetti compilati e pronti all'uso (tra cui **`Little-Batway.apk`** per Android e **`SEI_Vault_Suite.exe`** per Windows), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
+
+(https://github.com/EratonHuaikm/Man_C-MWG_project/releases) di APK compilati (`arm64-v8a` / Python-Kivy-Buildozer / C++17), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
 
 | Software / Modulo | Versione | Architettura & Funzione Principale | Release |
 | :--- | :---: | :--- | :---: |
