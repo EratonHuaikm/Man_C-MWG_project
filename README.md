@@ -21,8 +21,6 @@ Il progetto **Man_C-MWG** sviluppa e distribuisce software funzionante multipiat
 
 * **Applicazioni Android (`.apk`) & Software Windows (`.exe`) — Già Disponibili e Funzionanti:** Distribuzione attiva nella sezione [Releases](https://github.com) di pacchetti compilati e pronti all'uso (tra cui **`Little-Batway.apk`** per Android e **`SEI_Vault_Suite.exe`** per Windows), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
 
-(https://github.com/EratonHuaikm/Man_C-MWG_project/releases) di APK compilati (`arm64-v8a` / Python-Kivy-Buildozer / C++17), indipendenti, zero-cloud e collaudati offline su dispositivi reali:
-
 | Software / Modulo | Versione | Architettura & Funzione Principale | Release |
 | :--- | :---: | :--- | :---: |
 | **SBRW VACUUM** | `v1.0.0` | Pulitore Android standalone (modalità `Adb` TCP `127.0.0.1:5555` pure-Python RSA e `×Adb` senza root), telemetria RAM/Storage reale, protezione `/ABC/` e auto-exit. | [Scarica](https://github.com/EratonHuaikm/Man_C-MWG_project/releases/tag/v1.0.0) |
