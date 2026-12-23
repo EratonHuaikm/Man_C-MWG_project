@@ -2,7 +2,7 @@
 **🇮🇹 Italiano | [🇬🇧 English](#-little-batway-english)**
 
 <p align="center">
-  <img src="assets/Screenshot_20261215-233703.png" alt="Little-Batway - Rana Verde by AIKM beta" width="320" />
+  <img src="Screenshot_20261215-233703.png" alt="Little-Batway - Rana Verde by AIKM beta" width="320" />
 </p>
 
 > **Little-Batway** è un'applicazione autonoma (APK per Android) di monitoraggio batteria e temperatura con interfaccia animata pensata per avvicinare bambini e famiglie a una lettura più semplice dei consumi. Progetto **AIKM & SBRW-GE** — **Make World Green**.
