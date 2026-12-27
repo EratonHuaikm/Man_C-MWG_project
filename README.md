@@ -1,17 +1,16 @@
 # Man_C-MWG Project — SBRW-GE / AI-KM Ecosystem
 
-**Ecosistema software open-source operativo per la distribuzione di applicazioni Android (`.apk`) e software desktop Windows PC (`.exe`) disponibili, integrazione IoT, Digital Twin e test/simulazione su dispositivi reali.**
+**Ecosistema software open-source GPLv3 per la distribuzione di applicazioni Android (`.apk`) — es. Little-Batway Ailu (offline battery monitor for kids / app batteria bambini, zero ads) — e software desktop Windows PC (`.exe`) — es. SEI_Vault_Suite.exe — con integrazione IoT, Digital Twin e test/simulazione su dispositivi reali.**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Android APK: Disponibili](https://img.shields.io/badge/Android%20APK-Disponibili-3DDC84?logo=android&logoColor=white)](https://github.com/EratonHuaikm/Man_C-MWG_project/releases)
 [![Windows EXE: Disponibili](https://img.shields.io/badge/Windows%20EXE-Disponibili-0078D6?logo=windows&logoColor=white)](https://github.com/EratonHuaikm/Man_C-MWG_project/releases)
 [![Status: Operativo](https://img.shields.io/badge/Status-Operativo%20%7C%20IoT%20%26%20Digital%20Twin-brightgreen)](#)
-
-[![YouTube: @EratonHuaikm_Man_C-MWG](https://shields.io)](https://www.youtube.com/@EratonHuaikm_Man_C-MWG)
+[![YouTube](https://img.shields.io/badge/YouTube-@EratonHuaikm__Man__C--MWG-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@eratonhuaikm_man_c-mwg)
 
 👉 **Download diretto degli APK funzionanti e delle build `.exe`:** [Vai alla pagina Releases](https://github.com/EratonHuaikm/Man_C-MWG_project/releases)
 
-🎥 **Demo Video & Canale Ufficiale YouTube:** [Guarda l'app in azione su @EratonHuaikm_Man_C-MWG](https://www.youtube.com/@EratonHuaikm_Man_C-MWG)
+🎥 **Demo Video & Canale Ufficiale YouTube:** [Guarda l'app in azione su @EratonHuaikm_Man_C-MWG](https://www.youtube.com/@eratonhuaikm_man_c-mwg)
 
 ---
 
